@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "app/blogs/page.js": {
+      "maxDuration": 10
+    },
+    "app/blogs/[slug]/page.js": {
+      "maxDuration": 15
+    }
+  },
+  "regions": ["iad1"],
+  "framework": "nextjs"
+}

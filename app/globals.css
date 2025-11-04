@@ -1,0 +1,344 @@
+/* Import Tailwind CSS */
+@import "tailwindcss";
+
+/* Core Variables */
+:root {
+  --font-sans: var(--font-lexend-deca);
+  --font-mono: var(--font-jetbrains-mono);
+  /* Professional Three-Color System with your specified colors */
+  --primary: #350558; /* Vibrant purple - eye-catching and distinct */
+  --primary-light: #b44cfb; /* Lighter purple shade */
+  --primary-dark: #7a0dc8; /* Darker purple shade */
+
+  --secondary: #00bba7; /* Teal - fresh and professional */
+  --secondary-light: #20d9c2; /* Lighter teal shade */
+  --secondary-dark: #00967f; /* Darker teal shade */
+
+  --accent: #ffb347; /* Golden amber - complementary accent */
+  --accent-light: #ffc675; /* Lighter golden amber */
+  --accent-morelight: #f4cc9472;
+  --accent-dark: #e69c2e; /* Darker golden amber */
+
+  /* Functional colors derived from palette */
+  --success: #00bba7; /* Using secondary color */
+  --error: #f5316f; /* Complementary error tone */
+
+  /* Light Mode */
+  --background: #ffffff;
+  --background-subtle: #f9f6fe;
+  --text: #2d2348;
+  --text-secondary: #635c7d;
+  --border: #e8e0f7;
+  --shadow: 0 2px 6px rgba(152, 16, 250, 0.08);
+
+  /* Shared */
+  --text-on-color: #ffffff;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  --background: #1e1832;
+  --background-subtle: #2d2348;
+  --text: #f5f3fc;
+  --text-secondary: #c6c0db;
+  --border: #4a3a7d;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --light-shadow: 0 0 100px rgba(147, 51, 234, 0.2),
+    0 0 150px_ gba(236, 72, 153, 0.1);
+}
+
+/* Base Styles */
+body {
+  font-family: var(--font-sans), sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Focus States */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Text Utilities */
+.text-primary {
+  color: var(--primary);
+}
+.text-primary-dark {
+  color: var(--primary-dark);
+}
+.text-secondary {
+  color: var(--secondary);
+}
+.text-secondary-dark {
+  color: var(--secondary-dark);
+}
+.text-accent {
+  color: var(--accent);
+}
+.text-body {
+  color: var(--text);
+}
+.text-muted {
+  color: var(--text-secondary);
+}
+.text-on-color {
+  color: var(--text-on-color);
+}
+
+/* Background Utilities */
+.bg-main {
+  background-color: var(--background);
+}
+.bg-subtle {
+  background-color: var(--background-subtle);
+}
+.bg-primary {
+  background-color: var(--primary);
+}
+.bg-primary-light {
+  background-color: var(--primary-light);
+}
+.bg-primary-dark {
+  background-color: var(--primary-dark);
+}
+.bg-secondary {
+  background-color: var(--secondary);
+}
+.bg-secondary-light {
+  background-color: var(--secondary-light);
+}
+.bg-secondary-dark {
+  background-color: var(--secondary-dark);
+}
+.bg-accent {
+  background-color: var(--accent);
+}
+.bg-accent-light {
+  background-color: var(--accent-light);
+}
+
+.bg-accent-morelight {
+  background-color: var(--accent-morelight);
+}
+.bg-success {
+  background-color: var(--success);
+}
+.bg-error {
+  background-color: var(--error);
+}
+
+/* Border Utilities */
+.border {
+  border-color: var(--border);
+}
+.border-primary {
+  border-color: var(--primary);
+}
+.border-secondary {
+  border-color: var(--secondary);
+}
+.border-accent {
+  border-color: var(--accent);
+}
+
+/* Shadow Utilities */
+.shadow {
+  box-shadow: var(--shadow);
+}
+.shadow-lg {
+  box-shadow: 0 4px 15px rgba(152, 16, 250, 0.15);
+}
+.shadow-primary {
+  box-shadow: 0 4px 12px rgba(152, 16, 250, 0.18);
+}
+.shadow-secondary {
+  box-shadow: 0 4px 12px rgba(0, 187, 167, 0.18);
+}
+
+/* Gradient Utilities */
+
+.bg-gradient-primary {
+  background: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    /* from-blue-600 */ #1d4ed8 50%,
+    /* via-blue-700 */ #1e40af 100% /* to-blue-800 */
+  );
+  /* box-shadow: 0 8px 20px rgba(173, 100, 226, 0.911);
+  transition: all 0.3s ease; */
+}
+
+.bg-gradient-primary-2 {
+  background: linear-gradient(
+    135deg,
+    #c44aff 0%,
+    var(--primary) 25%,
+    #8b0bd6 50%,
+    #7a0dc8 75%,
+    #6000bb 100%
+  );
+  /* box-shadow: 0 8px 20px rgba(152, 16, 250, 0.747);
+  transition: all 0.3s ease; */
+}
+/* .bg-gradient-primary:hover {
+  background: linear-gradient(
+    135deg,
+    #d067ff 0%,
+    #a321ff 25%,
+    #9810fa 50%,
+    #8b0bd6 20%,
+    #7a0dc8 20%
+  );
+  box-shadow: 0 10px 25px rgba(152, 16, 250, 0.35);
+} */
+
+.bg-gradient-secondary {
+  background: linear-gradient(
+    135deg,
+    var(--secondary) 0%,
+    var(--secondary-dark) 100%
+  );
+}
+.bg-gradient-accent {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+}
+.bg-gradient-vibrant {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+}
+
+/* Button Utilities */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--text-on-color);
+  transition: all 0.2s ease-in-out;
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  box-shadow: var(--shadow-primary);
+}
+.btn-secondary {
+  background-color: var(--secondary);
+  color: var(--text-on-color);
+  transition: all 0.2s ease-in-out;
+}
+.btn-secondary:hover {
+  background-color: var(--secondary-dark);
+  box-shadow: var(--shadow-secondary);
+}
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--text-on-color);
+  transition: all 0.2s ease-in-out;
+}
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  transition: all 0.2s ease-in-out;
+}
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--text-on-color);
+}
+
+.my-element {
+  box-shadow: var(--light-shadow);
+}
+
+/* Scrollbar and Snapping */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.snap-x {
+  scroll-snap-type: x mandatory;
+}
+.snap-start {
+  scroll-snap-align: start;
+}
+
+.border-gradient {
+  border-image: linear-gradient(to right, #a855f7, #14b8a6) 1;
+}
+
+.bg-blue-line {
+  background-color: #2563eb;
+}
+
+.tiptap {
+  :first-child {
+    margin-top: 0;
+  }
+
+  pre {
+    background: var(--black);
+    border-radius: 0.5rem;
+    color: var(--white);
+    font-family: "JetBrainsMono", monospace;
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
+
+    code {
+      background: none;
+      color: inherit;
+      font-size: 0.8rem;
+      padding: 0;
+    }
+
+    /* Code styling */
+    .hljs-comment,
+    .hljs-quote {
+      color: #616161;
+    }
+
+    .hljs-variable,
+    .hljs-template-variable,
+    .hljs-attribute,
+    .hljs-tag,
+    .hljs-regexp,
+    .hljs-link,
+    .hljs-name,
+    .hljs-selector-id,
+    .hljs-selector-class {
+      color: #f98181;
+    }
+
+    .hljs-number,
+    .hljs-meta,
+    .hljs-built_in,
+    .hljs-builtin-name,
+    .hljs-literal,
+    .hljs-type,
+    .hljs-params {
+      color: #fbbc88;
+    }
+
+    .hljs-string,
+    .hljs-symbol,
+    .hljs-bullet {
+      color: #b9f18d;
+    }
+
+    .hljs-title,
+    .hljs-section {
+      color: #faf594;
+    }
+
+    .hljs-keyword,
+    .hljs-selector-tag {
+      color: #70cff8;
+    }
+
+    .hljs-emphasis {
+      font-style: italic;
+    }
+
+    .hljs-strong {
+      font-weight: 700;
+    }
+  }
+}
